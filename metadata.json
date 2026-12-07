@@ -1,0 +1,6 @@
+{
+  "name": "KaushalSetu — ITI Apprenticeship & Trade Job Portal",
+  "description": "Centralized digital portal connecting ITI graduates and diploma holders with verified workshops, factories, and NAPS apprenticeship opportunities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
